@@ -1,483 +1,289 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"> 
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forge Consulting | Operational Improvement & AI Readiness</title>
-    <meta name="description" content="Forge Groundworks Consulting helps small and mid-sized businesses in the greater St. Louis region eliminate waste, improve operations, and navigate AI adoption. Based in St. Clair, Missouri.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --charcoal: #1a1a1a;
-            --steel: #2d2d2d;
-            --warm-gray: #4a4540;
-            --medium-gray: #6b6560;
-            --light-warm: #f5f0eb;
-            --off-white: #faf8f5;
-            --ember: #c45a2d;
-            --ember-dark: #a34822;
-            --rule: #d4cec7;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1d4d42">
+  <title>Forge Groundworks | AI Consulting &amp; Personal Guidance</title>
+  <meta name="description" content="Practical AI analysis and consulting for small businesses. Patient, individual AI guidance for people navigating change. Work with Jake Little at Forge Groundworks in St. Clair, Missouri.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Forge Groundworks | AI Consulting &amp; Personal Guidance">
+  <meta property="og:description" content="Put AI to work. Find your way forward. Practical consulting for small businesses and thoughtful, one-to-one guidance for individuals.">
+  <meta property="og:url" content="https://forgegroundworks.com/">
+  <link rel="canonical" href="https://forgegroundworks.com/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d4d42'/%3E%3Cpath d='M18 48V16h30v7H26v8h17v7H26v10Z' fill='%23f5a77c'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: light;
+      --green: #1d4d42;
+      --deep-green: #163d34;
+      --cream: #f6f3e9;
+      --peach: #f5a77c;
+      --ink: #203f36;
+      --muted: #52665c;
+      --sage: #e7ece2;
+      --line: #c8d0c5;
+      --light-line: #66877b;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 2rem; }
+    body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-family: var(--serif); font-weight: 400; }
+    h1, h2, h3 { text-wrap: balance; }
+    a { color: inherit; text-underline-offset: .25em; }
+    a, button { -webkit-tap-highlight-color: transparent; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 6px; }
+    ::selection { color: var(--deep-green); background: var(--peach); }
+    .wrap { width: min(1120px, calc(100% - 96px)); margin-inline: auto; }
+    .eyebrow { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
+    .skip-link { position: absolute; top: -100px; left: 1rem; z-index: 10; padding: .7rem 1rem; color: var(--green); background: var(--cream); }
+    .skip-link:focus { top: 1rem; }
+    .arrow { display: inline-block; font-family: var(--sans); font-weight: 400; }
+    .text-link { display: inline-flex; align-items: center; gap: 1.5rem; font-weight: 600; font-size: .92rem; text-decoration-thickness: 1px; }
+    .text-link:hover { text-decoration-thickness: 2px; }
 
-        html {
-            font-size: 18px;
-            scroll-behavior: smooth;
-        }
+    /* A warm, editorial identity, built around the two people-facing services. */
+    .masthead { background: var(--green); color: var(--cream); }
+    .header { display: flex; align-items: center; justify-content: space-between; gap: 2rem; min-height: 112px; border-bottom: 1px solid var(--light-line); }
+    .brand { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; flex-shrink: 0; }
+    .brand-mark { width: 34px; height: 42px; color: var(--peach); }
+    .brand-type { display: flex; flex-direction: column; }
+    .brand-name { font-family: var(--serif); font-size: 2rem; line-height: 1; letter-spacing: .025em; }
+    .brand-sub { font-size: .58rem; letter-spacing: .26em; font-weight: 600; margin-top: 7px; }
+    .nav { display: flex; align-items: center; gap: 2rem; }
+    .nav a { font-size: .82rem; text-decoration: none; }
+    .nav a:hover { text-decoration: underline; }
+    .nav .nav-contact { border: 1px solid var(--light-line); padding: .65rem 1.1rem; }
+    .nav .nav-contact:hover { background: var(--cream); color: var(--green); text-decoration: none; }
+    .hero { padding-top: 68px; }
+    .hero .eyebrow { color: var(--peach); margin-bottom: 28px; }
+    .hero h1 { font-size: clamp(3.5rem, 6.3vw, 5.5rem); line-height: 1.08; letter-spacing: -.045em; max-width: 1060px; }
+    .hero h1 em { color: var(--peach); font-weight: 400; }
+    .hero-intro { font-size: clamp(1.05rem, 1.7vw, 1.2rem); line-height: 1.7; max-width: 670px; margin-top: 27px; color: #e2e9dd; }
+    .hero-paths { display: grid; grid-template-columns: 1fr 1fr; margin-top: 58px; padding-bottom: 44px; gap: 24px; }
+    .path { display: grid; grid-template-columns: auto 1fr auto; align-items: start; column-gap: 17px; border-top: 1px solid var(--light-line); padding: 20px 0 0; text-decoration: none; }
+    .path-number { color: var(--peach); font-size: .73rem; letter-spacing: .04em; padding-top: 3px; }
+    .path strong { display: block; font-size: 1rem; font-weight: 600; }
+    .path small { display: block; font-size: .84rem; margin-top: 4px; color: #d1ded3; }
+    .path .arrow { color: var(--peach); font-size: 1.4rem; line-height: 1.2; }
+    .path:hover strong { text-decoration: underline; text-underline-offset: .25em; }
 
-        body {
-            font-family: 'DM Sans', sans-serif;
-            color: var(--charcoal);
-            background-color: var(--off-white);
-            line-height: 1.7;
-            -webkit-font-smoothing: antialiased;
-        }
+    .section { padding-block: 96px; }
+    .section h2 { font-size: clamp(2.3rem, 4vw, 3.4rem); line-height: 1.13; letter-spacing: -.035em; }
+    .section .eyebrow { margin-bottom: 26px; color: var(--muted); }
+    .section-intro { margin-top: 23px; color: var(--muted); max-width: 520px; }
+    .business-layout { display: grid; grid-template-columns: .95fr 1.05fr; gap: 100px; }
+    .business-heading .text-link { margin-top: 30px; }
+    .service-list { padding-top: 2px; }
+    .service { display: grid; grid-template-columns: 31px 1fr; gap: 14px; padding-block: 24px; border-top: 1px solid var(--line); }
+    .service:first-child { padding-top: 0; border: 0; }
+    .service:last-child { padding-bottom: 0; }
+    .service-number { padding-top: 4px; font-size: .72rem; color: var(--muted); letter-spacing: .04em; }
+    .service h3 { font-size: 1.12rem; font-weight: 600; line-height: 1.4; margin-bottom: 9px; }
+    .service p { color: var(--muted); font-size: .94rem; line-height: 1.7; }
+    .personal { background: var(--sage); }
+    .personal-layout { display: grid; grid-template-columns: .95fr 1.05fr; gap: 100px; }
+    .personal h2 em { font-weight: 400; }
+    .personal .text-link { margin-top: 29px; }
+    .personal .service-list { padding-top: 1px; }
+    .personal .service { border-color: #becabd; }
+    .personal-note { margin-top: 28px; padding-top: 20px; border-top: 1px solid #becabd; font-size: .87rem; color: var(--muted); }
 
-        /* --- HEADER / NAV --- */
-        header {
-            padding: 1.5rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
+    .process { border-bottom: 1px solid var(--line); }
+    .process-title { display: flex; align-items: baseline; justify-content: space-between; gap: 2rem; margin-bottom: 40px; }
+    .process-title h2 { font-size: clamp(2.2rem, 3.5vw, 3rem); }
+    .process-title .eyebrow { margin: 0; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 42px; list-style: none; padding: 0; margin: 0; }
+    .step { border-top: 1px solid var(--line); padding-top: 20px; }
+    .step-number { font-family: var(--serif); font-style: italic; font-size: 1.35rem; color: var(--muted); }
+    .step h3 { font-size: 1.1rem; font-weight: 600; margin-top: 17px; margin-bottom: 10px; }
+    .step p { font-size: .92rem; color: var(--muted); }
 
-        .logo {
-            font-family: 'DM Serif Display', serif;
-            font-size: 1.5rem;
-            color: var(--charcoal);
-            text-decoration: none;
-            letter-spacing: -0.01em;
-        }
+    .about { display: grid; grid-template-columns: .95fr 1.05fr; column-gap: 100px; }
+    .about h2 { max-width: 380px; }
+    .about-copy p + p { margin-top: 18px; }
+    .about-copy p { color: var(--muted); font-size: .96rem; }
+    .about-copy .about-intro { font-size: 1.15rem; color: var(--ink); }
+    .credentials { display: flex; flex-wrap: wrap; gap: 9px; list-style: none; padding: 0; margin: 27px 0 0; }
+    .credentials li { font-size: .74rem; border: 1px solid var(--line); padding: 5px 10px; }
+    .signature { margin-top: 27px; display: block; font-family: var(--serif); font-size: 1.55rem; font-style: italic; }
+    .signature-caption { display: block; font-size: .75rem; margin-top: 2px; color: var(--muted); }
 
-        .logo span {
-            color: var(--ember);
-        }
+    .contact { background: var(--green); color: var(--cream); }
+    .contact-layout { display: grid; grid-template-columns: 1.15fr .85fr; gap: 90px; align-items: end; }
+    .contact .eyebrow { color: var(--peach); }
+    .contact h2 { max-width: 670px; font-size: clamp(2.6rem, 4.5vw, 3.8rem); }
+    .contact h2 em { color: var(--peach); }
+    .contact-copy p { color: #e2e9dd; font-size: .96rem; }
+    .button { display: inline-flex; justify-content: center; align-items: center; gap: 2rem; background: var(--peach); color: var(--deep-green); border: 1px solid var(--peach); padding: 13px 21px; text-decoration: none; font-size: .92rem; font-weight: 600; margin-top: 23px; }
+    .button:hover { background: var(--cream); border-color: var(--cream); }
+    .contact-email { display: block; margin-top: 17px; font-size: .8rem; color: #e2e9dd; overflow-wrap: anywhere; }
+    .footer { background: var(--deep-green); color: #d1ded3; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 25px; font-size: .73rem; }
+    .footer-location { text-align: right; }
 
-        nav a {
-            font-size: 0.85rem;
-            font-weight: 500;
-            color: var(--warm-gray);
-            text-decoration: none;
-            margin-left: 2rem;
-            transition: color 0.2s;
-            letter-spacing: 0.02em;
-        }
-
-        nav a:hover {
-            color: var(--ember);
-        }
-
-        /* --- HERO --- */
-        .hero {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 5rem 2rem 4rem;
-        }
-
-        .hero h1 {
-            font-family: 'DM Serif Display', serif;
-            font-size: 2.8rem;
-            line-height: 1.2;
-            color: var(--charcoal);
-            max-width: 700px;
-            margin-bottom: 1.5rem;
-            letter-spacing: -0.02em;
-        }
-
-        .hero p {
-            font-size: 1.1rem;
-            color: var(--medium-gray);
-            max-width: 600px;
-            margin-bottom: 2rem;
-        }
-
-        .hero-cta {
-            display: inline-block;
-            background: var(--ember);
-            color: white;
-            padding: 0.8rem 2rem;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.9rem;
-            letter-spacing: 0.03em;
-            transition: background 0.2s;
-        }
-
-        .hero-cta:hover {
-            background: var(--ember-dark);
-        }
-
-        /* --- DIVIDER --- */
-        .divider {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        .divider hr {
-            border: none;
-            border-top: 1px solid var(--rule);
-        }
-
-        /* --- APPROACH --- */
-        .approach {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 4rem 2rem;
-        }
-
-        .approach .section-label {
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            color: var(--ember);
-            margin-bottom: 1.5rem;
-        }
-
-        .approach h2 {
-            font-family: 'DM Serif Display', serif;
-            font-size: 1.8rem;
-            line-height: 1.3;
-            color: var(--charcoal);
-            max-width: 600px;
-            margin-bottom: 1.5rem;
-        }
-
-        .approach-text {
-            max-width: 650px;
-        }
-
-        .approach-text p {
-            color: var(--warm-gray);
-            margin-bottom: 1.2rem;
-        }
-
-        /* --- SERVICES --- */
-        .services {
-            background: var(--charcoal);
-            color: var(--light-warm);
-            padding: 4rem 2rem;
-        }
-
-        .services-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .services .section-label {
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            color: var(--ember);
-            margin-bottom: 2rem;
-        }
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2.5rem;
-        }
-
-        .service-item h3 {
-            font-family: 'DM Serif Display', serif;
-            font-size: 1.25rem;
-            color: var(--off-white);
-            margin-bottom: 0.75rem;
-        }
-
-        .service-item p {
-            color: #a09a93;
-            font-size: 0.95rem;
-            line-height: 1.7;
-        }
-
-        /* --- CREDENTIALS --- */
-        .credentials {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 4rem 2rem;
-        }
-
-        .credentials .section-label {
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            color: var(--ember);
-            margin-bottom: 1.5rem;
-        }
-
-        .credentials-list {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1rem;
-        }
-
-        .credential {
-            padding: 1.25rem 0;
-            border-bottom: 1px solid var(--rule);
-        }
-
-        .credential strong {
-            display: block;
-            font-weight: 600;
-            color: var(--charcoal);
-            margin-bottom: 0.25rem;
-        }
-
-        .credential span {
-            font-size: 0.9rem;
-            color: var(--medium-gray);
-        }
-
-        /* --- ABOUT --- */
-        .about {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 4rem 2rem;
-        }
-
-        .about .section-label {
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            color: var(--ember);
-            margin-bottom: 1.5rem;
-        }
-
-        .about-content {
-            max-width: 650px;
-        }
-
-        .about-content p {
-            color: var(--warm-gray);
-            margin-bottom: 1.2rem;
-        }
-
-        /* --- CONTACT --- */
-        .contact {
-            background: var(--light-warm);
-            padding: 4rem 2rem;
-        }
-
-        .contact-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .contact .section-label {
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            color: var(--ember);
-            margin-bottom: 1.5rem;
-        }
-
-        .contact h2 {
-            font-family: 'DM Serif Display', serif;
-            font-size: 1.8rem;
-            color: var(--charcoal);
-            margin-bottom: 1rem;
-        }
-
-        .contact p {
-            color: var(--warm-gray);
-            margin-bottom: 2rem;
-            max-width: 500px;
-        }
-
-        .contact-info a {
-            display: block;
-            color: var(--charcoal);
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 1rem;
-            margin-bottom: 0.5rem;
-            transition: color 0.2s;
-        }
-
-        .contact-info a:hover {
-            color: var(--ember);
-        }
-
-        .contact-location {
-            margin-top: 1.5rem;
-            font-size: 0.9rem;
-            color: var(--medium-gray);
-        }
-
-        /* --- FOOTER --- */
-        footer {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.8rem;
-            color: var(--medium-gray);
-        }
-
-        footer a {
-            color: var(--medium-gray);
-            text-decoration: none;
-        }
-
-        /* --- RESPONSIVE --- */
-        @media (max-width: 768px) {
-            html {
-                font-size: 16px;
-            }
-
-            header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 1rem;
-            }
-
-            nav a {
-                margin-left: 0;
-                margin-right: 1.5rem;
-            }
-
-            .hero {
-                padding: 3rem 1.5rem 2.5rem;
-            }
-
-            .hero h1 {
-                font-size: 2rem;
-            }
-
-            .services, .contact {
-                padding: 3rem 1.5rem;
-            }
-
-            .services-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .credentials-list {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+    @media (min-width: 1500px) {
+      .hero { padding-top: 82px; }
+      .hero-paths { margin-top: 66px; }
+    }
+    @media (max-width: 1000px) {
+      .wrap { width: calc(100% - 64px); }
+      .nav { gap: 1.15rem; }
+      .business-layout, .personal-layout, .about { gap: 50px; }
+      .contact-layout { gap: 45px; }
+      .section { padding-block: 76px; }
+    }
+    @media (max-width: 720px) {
+      html { scroll-padding-top: 1rem; }
+      .wrap { width: calc(100% - 40px); }
+      .header { align-items: flex-start; flex-wrap: wrap; gap: 24px; padding-block: 24px 19px; min-height: auto; }
+      .brand-name { font-size: 1.8rem; }
+      .brand-mark { width: 30px; height: 36px; }
+      .nav { width: 100%; justify-content: space-between; gap: 8px; }
+      .nav a { font-size: .76rem; white-space: nowrap; padding-block: 4px; }
+      .nav .nav-contact { padding: 0; border: 0; text-decoration: underline; text-underline-offset: .3em; }
+      .nav .nav-contact:hover { background: transparent; color: var(--peach); }
+      .hero { padding-top: 41px; }
+      .hero .eyebrow { font-size: .63rem; letter-spacing: .14em; margin-bottom: 24px; }
+      .hero h1 { font-size: clamp(2.8rem, 8.8vw, 4rem); line-height: 1.11; }
+      .hero-intro { font-size: 1rem; margin-top: 23px; }
+      .hero-paths { grid-template-columns: 1fr; margin-top: 35px; gap: 22px; padding-bottom: 34px; }
+      .path { padding-top: 16px; }
+      .path strong { font-size: .96rem; }
+      .path small { font-size: .8rem; }
+      .section { padding-block: 58px; }
+      .section .eyebrow { margin-bottom: 20px; font-size: .66rem; }
+      .section h2 { font-size: 2.5rem; }
+      .business-layout, .personal-layout, .about, .contact-layout { grid-template-columns: 1fr; gap: 37px; }
+      .section-intro { font-size: .98rem; margin-top: 20px; }
+      .service h3 { font-size: 1.06rem; }
+      .service p { font-size: .92rem; }
+      .personal-note { font-size: .82rem; }
+      .process-title { display: block; margin-bottom: 30px; }
+      .process-title .eyebrow { margin-bottom: 20px; }
+      .steps { grid-template-columns: 1fr; gap: 25px; }
+      .step { display: grid; grid-template-columns: 28px 1fr; column-gap: 17px; }
+      .step-number { grid-row: 1 / 3; }
+      .step h3 { margin-top: 1px; margin-bottom: 7px; }
+      .step p { grid-column: 2; }
+      .about h2 { max-width: 420px; }
+      .signature { margin-top: 22px; }
+      .contact-layout { gap: 25px; }
+      .contact h2 { font-size: 2.8rem; }
+      .footer-inner { flex-direction: column; align-items: flex-start; gap: 12px; padding-block: 24px; }
+      .footer-location { text-align: left; }
+    }
+    @media print {
+      body { color: #000; background: #fff; font-size: 11pt; }
+      .masthead, .personal, .contact, .footer { background: #fff; color: #000; }
+      .nav, .hero-paths, .button, .skip-link { display: none; }
+      .wrap { width: 100%; }
+      .section, .hero { padding-block: 24px; }
+      .hero h1 { font-size: 32pt; }
+      .section h2 { font-size: 24pt; }
+      .hero h1 em, .contact h2 em, .hero .eyebrow, .contact .eyebrow, .hero-intro, .contact-copy p, .contact-email { color: #000; }
+      .business-layout, .personal-layout, .about, .contact-layout { gap: 30px; }
+      .service, .step { break-inside: avoid; }
+    }
+  </style>
 </head>
 <body>
-
-    <header>
-        <a href="#" class="logo">Forge<span>.</span></a>
-        <nav>
-            <a href="#approach">Approach</a>
-            <a href="#services">Services</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-        </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="masthead">
+    <header class="header wrap">
+      <a class="brand" href="#top" aria-label="Forge Groundworks home">
+        <svg class="brand-mark" viewBox="0 0 34 42" fill="none" aria-hidden="true"><path d="M2 40V2h30v7H10v10h18v7H10v14H2Z" fill="currentColor"/></svg>
+        <span class="brand-type"><span class="brand-name">Forge</span><span class="brand-sub">GROUNDWORKS</span></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#business">For business</a>
+        <a href="#personal">For individuals</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
-
-    <section class="hero">
-        <h1>Your business doesn't need more processes. It needs fewer.</h1>
-        <p>Forge Groundworks Consulting helps small and mid-sized businesses in the greater Franklin County region cut what isn't working, adopt the right tools, and build operations around the people who actually do the work.</p>
-        <a href="#contact" class="hero-cta">Start a conversation</a>
-    </section>
-
-    <div class="divider"><hr></div>
-
-    <section class="approach" id="approach">
-        <div class="section-label">Approach</div>
-        <h2>Most problems aren't solved by adding something smart. They're solved by stopping something stupid.</h2>
-        <div class="approach-text">
-            <p>If you want to make something 10% better, build a perfect process. If you want to make it 140% better, stop doing something that's actively hurting you.</p>
-            <p>Forge exists because most businesses are drowning in procedures, tools, and systems that were built for a situation that no longer exists. Meanwhile, new challenges&mdash;AI disruption, supply chain volatility, workforce turnover&mdash;demand clear thinking, not more complexity.</p>
-            <p>We come in, observe how your operation actually works (not how it's supposed to work on paper), and give you a short, honest assessment: what to stop doing, what to change, and what tools will genuinely help. No jargon, no 50-page reports, no solutions that require a PhD to implement.</p>
+  </div>
+  <main id="main">
+    <div class="masthead">
+      <section class="hero wrap" id="top" aria-labelledby="hero-title">
+        <span class="eyebrow">AI consulting &amp; personal guidance</span>
+        <h1 id="hero-title">Put AI to work.<br>Find your way <em>forward.</em></h1>
+        <p class="hero-intro">Professional AI analysis and consulting for small businesses. Patient, one-to-one guidance for people navigating change.</p>
+        <div class="hero-paths" aria-label="Explore our services">
+          <a class="path" href="#business"><span class="path-number" aria-hidden="true">01</span><span><strong>For your business</strong><small>Understand the possibilities. Make a practical plan.</small></span><span class="arrow" aria-hidden="true">↓</span></a>
+          <a class="path" href="#personal"><span class="path-number" aria-hidden="true">02</span><span><strong>For you</strong><small>Start where you are. Take the next step with support.</small></span><span class="arrow" aria-hidden="true">↓</span></a>
         </div>
-    </section>
+      </section>
+    </div>
 
-    <section class="services" id="services">
-        <div class="services-inner">
-            <div class="section-label">Services</div>
-            <div class="services-grid">
-                <div class="service-item">
-                    <h3>Operational Assessments</h3>
-                    <p>A one- to two-day on-site evaluation of your business. We observe your workflows, talk to your people, and deliver a clear written report identifying waste to eliminate, misalignments between teams, and practical changes you can act on immediately. Built on Six Sigma methodology, delivered in plain English.</p>
-                </div>
-                <div class="service-item">
-                    <h3>AI Readiness</h3>
-                    <p>AI is changing every industry, but most of what you're hearing is hype. We help you separate what's real from what's noise for your specific business. Which tools will actually save you time and money? Which processes are candidates for automation? Where should you wait? We give you answers grounded in your operation, not someone else's.</p>
-                </div>
-                <div class="service-item">
-                    <h3>Workshops &amp; Training</h3>
-                    <p>Half-day and full-day sessions for business owners and their teams. Topics include practical AI adoption, process improvement fundamentals, and navigating economic disruption. Available for individual businesses, chambers of commerce, and industry groups throughout the I-44 corridor and greater St. Louis region.</p>
-                </div>
-                <div class="service-item">
-                    <h3>Ongoing Advisory</h3>
-                    <p>Some changes need more than a report. For businesses implementing significant operational shifts, we offer monthly advisory retainers&mdash;ongoing support to help you execute, train your team, and adapt as conditions change. Think of it as a fractional operations partner without the overhead of a full-time hire.</p>
-                </div>
-            </div>
+  <section class="section wrap business-layout" id="business" aria-labelledby="business-title">
+    <div class="business-heading">
+      <span class="eyebrow">01 / For small businesses</span>
+      <h2 id="business-title">Make better decisions about AI.</h2>
+      <p class="section-intro">Find out where AI fits your business, what it would take to use it well, and whether it’s worth the investment. We start with the work your people actually do.</p>
+      <a class="text-link" href="mailto:jacob.little@forgegroundworks.com?subject=AI%20consulting%20for%20my%20business">Tell me about your business <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+    <div class="service-list">
+      <article class="service"><span class="service-number" aria-hidden="true">01</span><div><h3>AI opportunity &amp; workflow analysis</h3><p>A close look at your processes, recurring tasks, and bottlenecks. Get a clear assessment of where AI could help, where it may fall short, and which changes deserve attention first.</p></div></article>
+      <article class="service"><span class="service-number" aria-hidden="true">02</span><div><h3>Tool selection &amp; adoption planning</h3><p>Compare options against your needs, budget, and capacity. Build a practical plan that accounts for your team, the information you handle, and how you’ll judge whether a tool is working.</p></div></article>
+      <article class="service"><span class="service-number" aria-hidden="true">03</span><div><h3>Team training &amp; ongoing consulting</h3><p>Learn through tasks your team recognizes: drafting communications, organizing information, or improving repeatable work. Get guidance as you put the tools to use and your needs change.</p></div></article>
+    </div>
+  </section>
+
+  <section class="section personal" id="personal" aria-labelledby="personal-title">
+    <div class="wrap personal-layout">
+      <div>
+        <span class="eyebrow">02 / For individuals</span>
+        <h2 id="personal-title">A way forward.<br>At <em>your</em> pace.</h2>
+        <p class="section-intro">When you’re facing a difficult transition, a new technology can feel like one more thing to figure out. We’ll start with your situation and work at your pace, using AI where it helps you make progress.</p>
+        <p class="section-intro">You’ll work directly with Jake: someone who listens, helps you sort through the options, and stays focused on what matters to you. No technical background needed.</p>
+        <a class="text-link" href="mailto:jacob.little@forgegroundworks.com?subject=Individual%20AI%20guidance">Tell me where you’d like to start <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div>
+        <div class="service-list">
+          <article class="service"><span class="service-number" aria-hidden="true">01</span><div><h3>Get your bearings</h3><p>Use AI with guidance to organize scattered information, explore your options, and break a complicated task into steps you can take.</p></div></article>
+          <article class="service"><span class="service-number" aria-hidden="true">02</span><div><h3>Prepare for what comes next</h3><p>Work on a résumé, organize a job search, practice for an interview, or make a plan to learn something new. Bring the task or transition you’re facing.</p></div></article>
+          <article class="service"><span class="service-number" aria-hidden="true">03</span><div><h3>Build confidence with the tools</h3><p>Learn how to ask useful questions, check the answers, and make AI part of your day. We’ll work through real examples together until the next step feels manageable.</p></div></article>
         </div>
-    </section>
+        <p class="personal-note">You don’t need to arrive with a polished goal or know which tool to use. Figuring out where to begin can be part of the work.</p>
+      </div>
+    </div>
+  </section>
 
-    <section class="credentials">
-        <div class="section-label">Credentials</div>
-        <div class="credentials-list">
-            <div class="credential">
-                <strong>Six Sigma Black Belt</strong>
-                <span>Process improvement &amp; waste elimination</span>
-            </div>
-            <div class="credential">
-                <strong>Instructional Design</strong>
-                <span>Training program development &amp; workforce education</span>
-            </div>
-            <div class="credential">
-                <strong>AI &amp; Technology Adoption</strong>
-                <span>Innovation, optimization, &amp; security</span>
-            </div>
-        </div>
-    </section>
+  <section class="section process wrap" aria-labelledby="process-title">
+    <div class="process-title"><span class="eyebrow">How we work together</span><h2 id="process-title">Understand. Plan. Move forward.</h2></div>
+    <ol class="steps">
+      <li class="step"><span class="step-number" aria-hidden="true">01</span><h3>Start with a conversation.</h3><p>Tell me what you’re trying to do, what’s getting in the way, and what useful support would look like.</p></li>
+      <li class="step"><span class="step-number" aria-hidden="true">02</span><h3>Choose a sensible starting point.</h3><p>We’ll agree on a focus and the scope of the work, whether that’s a business assessment, training, or individual guidance.</p></li>
+      <li class="step"><span class="step-number" aria-hidden="true">03</span><h3>Put it into practice.</h3><p>Work through real tasks, see what helps, and adjust. The aim is progress you can understand and build on.</p></li>
+    </ol>
+  </section>
 
-    <div class="divider"><hr></div>
+  <section class="section about wrap" id="about" aria-labelledby="about-title">
+    <div>
+      <span class="eyebrow">Meet Jake Little</span>
+      <h2 id="about-title">Good guidance starts with listening.</h2>
+      <span class="signature">Jake Little</span><span class="signature-caption">Forge Groundworks · St. Clair, Missouri</span>
+    </div>
+    <div class="about-copy">
+      <p class="about-intro">My background brings together personal advising, instructional design, and operational improvement.</p>
+      <p>Advising has taught me to pay attention to the person, the pressures they’re under, and the steps that are realistic for them. That experience shapes how I work with business owners and individuals alike.</p>
+      <p>As a Six Sigma Black Belt, I also bring a structured approach to understanding how work gets done and where it can improve. Forge Groundworks combines that analysis with patient, practical teaching, so you can make informed decisions and use AI with greater confidence.</p>
+      <ul class="credentials" aria-label="Background and experience"><li>Personal advising</li><li>Six Sigma Black Belt</li><li>Instructional design</li></ul>
+    </div>
+  </section>
 
-    <section class="about" id="about">
-        <div class="section-label">About</div>
-        <div class="about-content">
-            <p>Forge Groundworks is led by Jake Little, a Six Sigma Black Belt and operational improvement specialist based in St. Clair, Missouri.</p>
-            <p>With a background spanning instructional design, workforce training, and organizational development, Jake has spent years inside institutions and businesses watching how work actually gets done&mdash;and where it breaks down. The pattern is almost always the same: good people trapped in bad systems, solving the wrong problems, measuring the wrong things.</p>
-            <p>Forge was built on a simple conviction: the people inside your organization already know what's broken. They just need someone from outside the building who can see across the silos, name the real problem, and help leadership act on it.</p>
-            <p>We serve manufacturers, healthcare providers, hospitality operators, and small businesses throughout Franklin County, the I-44 corridor, and the greater St. Louis region.</p>
-        </div>
-    </section>
-
-    <section class="contact" id="contact">
-        <div class="contact-inner">
-            <div class="section-label">Get in touch</div>
-            <h2>Let's talk about what's not working.</h2>
-            <p>No pitch, no pressure. If you're a business owner with an operation that's frustrating you, I'd like to hear about it.</p>
-            <div class="contact-info">
-                <a href="mailto:jacob.little@forgegroundworks.com">jacob.little@forgegroundworks.com</a>
-            </div>
-            <div class="contact-location">
-                Serving St. Clair, Union, Washington, Sullivan,<br>
-                the I-44 corridor &amp; greater St. Louis region
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <span>&copy; 2026 Forge Groundworks LLC</span>
-    </footer>
-
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-layout">
+      <div><span class="eyebrow">Let’s start where you are</span><h2 id="contact-title">What would you like<br>to move <em>forward?</em></h2></div>
+      <div class="contact-copy"><p>A business question, a difficult transition, or a task you could use some help with. Tell me a little about it, and we’ll talk about how I can help.</p><a class="button" href="mailto:jacob.little@forgegroundworks.com?subject=Let%E2%80%99s%20talk%20%E2%80%94%20Forge%20Groundworks">Start a conversation <span aria-hidden="true">↗</span></a><a class="contact-email" href="mailto:jacob.little@forgegroundworks.com">jacob.little@forgegroundworks.com</a></div>
+    </div>
+  </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>© 2026 Forge Groundworks LLC</span><span class="footer-location">Based in St. Clair, Missouri<br>Serving Franklin County &amp; the greater St. Louis region</span></div></footer>
 </body>
 </html>
